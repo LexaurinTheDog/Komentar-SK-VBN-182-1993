@@ -9,9 +9,9 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 25 rozhodnutí,
 | NS SR | [1Cdo/147/2018](NS-SR-1Cdo-147-2018.md) | 29. 6. 2020 | uznesenie | § 15 | [NS-SR-1Cdo-147-2018.md](NS-SR-1Cdo-147-2018.md) |
 | NS SR | [1Sžr/146/2012](NS-SR-1Sžr-146-2012.md) | 13. 8. 2013 | rozsudok | § 16 | [NS-SR-1Sžr-146-2012.md](NS-SR-1Sžr-146-2012.md) |
 | NS SR | [1Sžrk/5/2020](NS-SR-1Sžrk-5-2020.md) | 22. 6. 2021 | rozsudok | § 21 | [NS-SR-1Sžrk-5-2020.md](NS-SR-1Sžrk-5-2020.md) |
-| NS SR | [2Cdo/128/2023](NS-SR-2Cdo-128-2023.md) | 30. 7. 2025 | rozsudok | § 23 | [NS-SR-2Cdo-128-2023.md](NS-SR-2Cdo-128-2023.md) |
+| NS SR · **zrušené** [I. ÚS 58/2026](https://www.ustavnysud.sk/docDownload/0f4f5538-2bf7-4e0d-9d34-0c3eaebca83a) | [2Cdo/128/2023](NS-SR-2Cdo-128-2023.md) | 30. 7. 2025 | rozsudok | § 23 | [NS-SR-2Cdo-128-2023.md](NS-SR-2Cdo-128-2023.md) |
 | NS SR | [2Cdo/315/2021](NS-SR-2Cdo-315-2021.md) | 28. 9. 2023 | uznesenie | § 3 | [NS-SR-2Cdo-315-2021.md](NS-SR-2Cdo-315-2021.md) |
-| NS SR | [2MCdo/8/2013](NS-SR-2MCdo-8-2013.md) | 29. 5. 2014 | rozsudok | § 28 | [NS-SR-2MCdo-8-2013.md](NS-SR-2MCdo-8-2013.md) |
+| NS SR | [2MCdo/8/2013](NS-SR-2MCdo-8-2013.md) | 29. 5. 2014 | uznesenie | § 28 | [NS-SR-2MCdo-8-2013.md](NS-SR-2MCdo-8-2013.md) |
 | NS SR | [3Cdo/120/2018](NS-SR-3Cdo-120-2018.md) | 12. 9. 2019 | uznesenie | § 2 | [NS-SR-3Cdo-120-2018.md](NS-SR-3Cdo-120-2018.md) |
 | NS SR | [3Cdo/233/2016](NS-SR-3Cdo-233-2016.md) | 7. 8. 2018 | rozsudok | § 22 | [NS-SR-3Cdo-233-2016.md](NS-SR-3Cdo-233-2016.md) |
 | NS SR | [3Ndob/96/2024](NS-SR-3Ndob-96-2024.md) | 30. 4. 2025 | uznesenie | § 6 | [NS-SR-3Ndob-96-2024.md](NS-SR-3Ndob-96-2024.md) |
@@ -27,7 +27,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 25 rozhodnutí,
 | NS SR | [6Cdo/153/2022](NS-SR-6Cdo-153-2022.md) | 30. 4. 2025 | rozsudok | § 2 | [NS-SR-6Cdo-153-2022.md](NS-SR-6Cdo-153-2022.md) |
 | NS SR | [8Cdo/142/2024](NS-SR-8Cdo-142-2024.md) | 30. 7. 2025 | rozsudok | § 5 | [NS-SR-8Cdo-142-2024.md](NS-SR-8Cdo-142-2024.md) |
 | NS SR | [8Cdo/9/2025](NS-SR-8Cdo-9-2025.md) | 26. 5. 2026 | rozsudok | § 16 | [NS-SR-8Cdo-9-2025.md](NS-SR-8Cdo-9-2025.md) |
-| NS SR | [9Cdo/135/2022](NS-SR-9Cdo-135-2022.md) | 26. 7. 2023 | uznesenie | § 9 | [NS-SR-9Cdo-135-2022.md](NS-SR-9Cdo-135-2022.md) |
+| NS SR · **zrušené** [I. ÚS 61/2024](https://www.ustavnysud.sk/docDownload/7811bc44-04a9-4047-97c7-2526b217bb60) | [9Cdo/135/2022](NS-SR-9Cdo-135-2022.md) | 26. 7. 2023 | uznesenie | § 9 | [NS-SR-9Cdo-135-2022.md](NS-SR-9Cdo-135-2022.md) |
 | NSS SR | [1Stk/9/2024](NSS-SR-1Stk-9-2024.md) | 26. 3. 2026 | rozsudok | § 14a | [NSS-SR-1Stk-9-2024.md](NSS-SR-1Stk-9-2024.md) |
 | NSS SR | [4Stk/20/2022](NSS-SR-4Stk-20-2022.md) | 14. 6. 2023 | rozsudok | § 8a | [NSS-SR-4Stk-20-2022.md](NSS-SR-4Stk-20-2022.md) |
 | NSS SR | [5Sžrk/1/2020](NSS-SR-5Sžrk-1-2020.md) | 28. 6. 2022 | rozsudok | § 21; § 4 | [NSS-SR-5Sžrk-1-2020.md](NSS-SR-5Sžrk-1-2020.md) |

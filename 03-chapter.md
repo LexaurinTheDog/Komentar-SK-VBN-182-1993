@@ -100,6 +100,10 @@ Tretia časť zákona upravuje osobitný, pôvodný spôsob vzniku vlastníctva 
   >
   > „Preto zmluvné ustanovenie o odklade vzniku vlastníctva až k okamihu právoplatnosti kolaudačného rozhodnutia (resp. rozhodnutia stavebného úradu o povolení užívania bytového domu alebo jeho časti) nie je oprávnené eliminovať účinky zákona.“
 
+**Vymedzenie budúcich priestorov.** Pri posudzovaní oprávnenia založiť celú stavbu súd vychádzal z rozdelenia konkrétnych bytových a nebytových priestorov v zmluve o výstavbe. Nadobudnutie podľa tejto zmluvy považoval za originárne a neprijal tvrdenie o výlučnom vlastníctve záložcu. Výrok o neexistencii záložného práva odvolací súd potvrdil sčasti z iných dôvodov.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 14. 10. 2013, [17C/51/2007](https://obcan.justice.sk/content/public/item/9ff16e58-0c4d-408e-8be9-4ad7ceeda143), ECLI:SK:OSBA1:2013:1107205981.13.*
+
 ### § 22
 
 **Doslovné znenie:**
@@ -158,6 +162,7 @@ Ustanovenie § 23 rieši vzťah vlastníctva bytu k pozemku, na ktorom dom stoj�
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [2Cdo/128/2023](https://obcan.justice.sk/content/public/item/0f52929d-f63b-4709-bc34-5f072263077a) — 30. 7. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-128-2023.md)
+  **Zrušené rozhodnutie.** ÚS SR nálezom [I. ÚS 58/2026](https://www.ustavnysud.sk/docDownload/0f4f5538-2bf7-4e0d-9d34-0c3eaebca83a) zo dňa 7. mája 2026 (výrok 2) zrušil citované rozhodnutie a vec vrátil najvyššiemu súdu. V bode 40 zrušeného rozsudku najvyšší súd reprodukoval odôvodnenie súdu prvej inštancie. Ten použil náhradu podľa § 23 ods. 5 ako argument pri posudzovaní vecného bremena podľa § 4 ods. 1 zákona č. 66/2009 Z. z. Práve tohto druhého režimu sa týka nález. Ústavný súd zohľadnil, že napadnutý rozsudok bol vyhlásený po 27. júni 2025, keď nadobudlo právoplatnosť uznesenie PL. ÚS 12/2025. Najvyšší súd má o nároku rozhodnúť znova s prihliadnutím na individuálne okolnosti prípadu (body 19 až 23 nálezu).
   > „Ak judikatúra najvyššieho súdu, akceptovaná ústavným súdom, dospela k záveru, že právo na náhradu za obmedzenie vlastníckeho práva podľa § 23 ods. 5 zákona č. 182/1993 Z. z. vzniklo ex lege jednorazovo tomu, kto bol vlastníkom zaťaženého pozemku ku dňu účinnosti tohto zákona, nemôže byť tomu inak ani pri zriadení vecného bremena podľa § 4 ods. 1 zákona č. 66/2009 Z. z.“
   >
   > „Najvyšší súd vo svojom rozhodnutí sp. zn. 3Cdo/49/2014 konštatoval, že finančná náhrada za zriadenie vecného bremena podľa § 23 ods. 5 zákona č. 182/1993 Z. z. je nepochybne majetkovým právom osoby, ktorá je povinným subjektom z vecného bremena.“
@@ -237,7 +242,7 @@ Ustanovenie § 28 zakotvuje základný nárok nájomcu družstevného bytu, ktor
   >
   > „Podľa názoru dovolacieho súdu aj keď účelom zákonom stanoveného nároku člena bytového družstva na prevod vlastníctva bytu, nájom ktorého je s členstvom v bytovom družstve spojený, je ochrana jeho majetkovej hodnoty, v rozpore s ktorým účelom nemôže byť členom družstva slobodne prejavená vôľa nadobudnúť družstevný byt do BSM“
   *Poznámka:* Citované sú právna veta R 11/2022 (2Cdo/7/2019) a pasáž z tohto rozhodnutia, na ktoré dovolací súd nadviazal ako na ustálenú rozhodovaciu prax.
-- *NS SR* [2MCdo/8/2013](https://obcan.justice.sk/content/public/item/14464f2a-8ffc-4433-bfce-f808ad1e2fb3) — 29. 5. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2MCdo-8-2013.md)
+- *NS SR* [2MCdo/8/2013](https://obcan.justice.sk/content/public/item/14464f2a-8ffc-4433-bfce-f808ad1e2fb3) — 29. 5. 2014, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2MCdo-8-2013.md)
   > „Pre správne posúdenie opodstatnenosti žaloby v danej veci, bolo potrebné riešiť otázku, či nadobudnutie nehnuteľnosti postupom podľa § 16 a § 28 zákona č. 182/1993 Z.z. manželom, ktorý je výlučným členom bytového družstva, má za následok vznik jeho výlučného vlastníckeho práva k predmetu prevodu, alebo či dôjde k založeniu spoluvlastníckeho práva oboch manželov v zmysle § 143 Občianskeho zákonníka.“
   >
   > „Nie je pritom rozhodujúce, z akých prostriedkov bola zaplatená kúpna cena bytu, nakoľko táto okolnosť nemá vplyv na transformáciu výlučného majetku jedného z manželov pred uzavretím manželstva (majetku nadobudnutého jedným z manželov za majetok patriaci do výlučného vlastníctva tohto manžela). Keďže žalobkyňa nadobudla členstvo a nájom bytu ešte pred uzavretím manželstva, uzavretím manželstva vzniklo manželom len právo spoločného nájmu družstevného bytu, nie však spoločné členstvo v družstve a prevod bytu len do vlastníctva žalobkyne bol v súlade s § 16 a § 28 zákona č. 182/1993 Z.z.“
