@@ -42,6 +42,7 @@ Odsek 4 zakotvuje osobitnú, časovo naliehavú povinnosť správcu alebo predse
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [9Cdo/135/2022](https://obcan.justice.sk/content/public/item/bde97796-b569-4a77-9db1-6b75cefb54c8) — 26. 7. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-135-2022.md)
+  **Zrušené rozhodnutie.** ÚS SR nálezom [I. ÚS 61/2024](https://www.ustavnysud.sk/docDownload/7811bc44-04a9-4047-97c7-2526b217bb60) zo dňa 11. apríla 2024 (výrok 2) zrušil citované rozhodnutie a vec vrátil najvyššiemu súdu. V bode 54 zrušeného uznesenia sa najvyšší súd vyjadril k spoločnému vystupovaniu správcu a vlastníkov bytov. Ústavný súd v bodoch 28 až 31 nálezu vytkol najvyššiemu súdu, že nevysvetlil, prečo dovolanie odmietol, hoci v porovnateľných prípadoch považoval dovolania toho istého sťažovateľa za prípustné a dôvodné. Odlišný výsledok si vyžadoval vyrovnanie sa so skoršími rozhodnutiami.
   > „V prejednávanej veci si žalobcovia zvolili spôsob uplatnenia svojich nárokov tak, že na strane žalobcov popri správcovi bytov vystupovali aj jednotliví vlastníci bytov v bytovom dome, pričom dovolací súd na podklade vyššie uvedeného vo všeobecnosti konštatuje, že zákon č. 182/1993 Z. z. (ani po 1. novembri 2018) takýto postup nevylučuje.“
   *Poznámka:* Záver sa týka zastupovania vlastníkov správcom podľa § 9 ods. 7 aj po novele vykonanej zákonom č. 283/2018 Z. z.
 

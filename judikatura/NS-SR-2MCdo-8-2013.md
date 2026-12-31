@@ -6,7 +6,7 @@
 | Spisová značka | 2MCdo/8/2013 |
 | ECLI | ECLI:SK:NSSR:2014:8806200982.1 |
 | Dátum rozhodnutia | 29. 5. 2014 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [obcan.justice.sk](https://obcan.justice.sk/content/public/item/14464f2a-8ffc-4433-bfce-f808ad1e2fb3) |
 | Znenie predpisu ku dňu rozhodnutia | [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/1993/182/20120301.html#paragraf-28) |
 

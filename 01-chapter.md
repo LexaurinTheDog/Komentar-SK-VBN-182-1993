@@ -439,6 +439,10 @@ Ustanovenie § 8 otvára oddiel zákona venovaný druhej zákonom predpokladanej
 - *NS SR* [5Asan/25/2018](https://www.nsud.sk/data/att/2e0/643878.3b4a13.pdf) — 31. 7. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Asan-25-2018.md)
   > „Prostriedky fondu prevádzky, údržby a opráv sú majetkom vlastníkov bytov a nebytových priestorov v dome … a nie majetkom správcu. O použití prostriedkov fondu prevádzky, údržby a opráv rozhodujú vlastníci bytov a nebytových priestorov v dome (§ 14 zákona č. 182/1993 Z.z.). V prípade uzavretia zmluvy o výkone správy s prostriedkami vo fonde prevádzky, údržby a opráv hospodári správca - ide tu o poskytovanie služby správcom vlastníkom bytov a nebytových priestorov v dome vo vzťahu predávajúci - spotrebiteľ.“
 
+**Kontinuita správy pri zmene správcu.** Súd v bodoch 26 až 30 spojil ochranu vlastníkov podľa vtedajšieho odseku 2 s potrebou zachovať údaje o ich platbách. Pri výpisoch prihliadal na to, kam vlastníci skutočne poukazovali peniaze, aj keď išlo o účet označený bývalým správcom za súkromný.
+
+*Okresný súd Bardejov, rozsudok zo dňa 19. 5. 2017, [6C/121/2010](https://obcan.justice.sk/content/public/item/60bd99b4-ca9a-45e4-a39b-1cae9c65c314), ECLI:SK:OSBJ:2017:8210203715.14.*
+
 ### § 8a
 
 **Doslovné znenie:**
@@ -490,6 +494,14 @@ Ustanovenie § 8a je najobsiahlejším ustanovením celej kapitoly a podrobne up
   > „Senát kasačného súdu konštatoval, že právny výklad ust. § 8a ods. 2 zákona č. 182/1993 Z. z. o vlastníctve bytov a nebytových priestorov ohľadom spôsobu doručovania správy o výsledku činnosti správcu za predchádzajúci kalendárny rok tak, ako to urobil krajský súd je správny a kasačný súd sa s ním v celom rozsahu stotožnil.“
   >
   > „Aj podľa názoru senátu kasačného súdu, vzhľadom ku skutočnosti, že zákonná norma neobsahuje konkrétny spôsob doručenia správy o činnosti za predchádzajúci kalendárny rok má za to, že doručenie spôsobom, aký zvolil správca domu, tzn. doručenie prostredníctvom zvolených zástupcov jednotlivých vchodov bytového domu je súladné so zákonom v spojení s ustanoveniami zmluvy o správe domu, ktorá bola uzatvorená medzi vlastníkmi bytov a nebytových priestorov a správcom domu.“
+
+**Vyúčtovania odoslané vlastníkom.** Podľa bodov 25 až 29 odoslanie vyúčtovaní jednotlivým vlastníkom nevyvrátilo povinnosť odovzdať ich novému správcovi podľa vtedajšieho odseku 2. Bývalý správca ich sám vyhotovoval. Pri námietke archivácie súd zohľadnil, že vedel o začatom spore.
+
+*Okresný súd Bardejov, rozsudok zo dňa 19. 5. 2017, [6C/121/2010](https://obcan.justice.sk/content/public/item/60bd99b4-ca9a-45e4-a39b-1cae9c65c314), ECLI:SK:OSBJ:2017:8210203715.14.*
+
+**Účet používaný aj na iné platby.** Krajský súd v bode 6 potvrdil povinnosť predložiť výpisy v rozsahu platieb vlastníkov konkrétneho domu. Ostatné obraty mohli zostať nezobrazené, čím súd odpovedal aj na námietku obchodného tajomstva. Predloženie výpisov odlíšil od ďalšej existencie účtu.
+
+*Krajský súd v Prešove, rozsudok zo dňa 27. 6. 2018, [23Co/114/2017](https://obcan.justice.sk/content/public/item/8c54d980-c586-44db-8493-ed183d9b2f15), ECLI:SK:KSPO:2018:8210203715.7.*
 
 ### § 8b
 

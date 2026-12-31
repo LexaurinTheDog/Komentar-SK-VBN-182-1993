@@ -31,6 +31,7 @@ Vyťažených bolo 28 judikatúrnych téz z 25 miestnych rozhodnutí.
 ### [§ 9](02-chapter.md)
 
 - *NS SR* [9Cdo/135/2022](judikatura/NS-SR-9Cdo-135-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/bde97796-b569-4a77-9db1-6b75cefb54c8)) — 26. 7. 2023, uznesenie, citovaná pasáž
+  **Zrušené rozhodnutie.** ÚS SR nálezom [I. ÚS 61/2024](https://www.ustavnysud.sk/docDownload/7811bc44-04a9-4047-97c7-2526b217bb60) zo dňa 11. apríla 2024 (výrok 2) zrušil citované rozhodnutie a vec vrátil najvyššiemu súdu.
   > „V prejednávanej veci si žalobcovia zvolili spôsob uplatnenia svojich nárokov tak, že na strane žalobcov popri správcovi bytov vystupovali aj jednotliví vlastníci bytov v bytovom dome, pričom dovolací súd na podklade vyššie uvedeného vo všeobecnosti konštatuje, že zákon č. 182/1993 Z. z. (ani po 1. novembri 2018) takýto postup nevylučuje.“
 
 ### [§ 11](02-chapter.md)
@@ -103,6 +104,7 @@ Vyťažených bolo 28 judikatúrnych téz z 25 miestnych rozhodnutí.
 ### [§ 23](03-chapter.md)
 
 - *NS SR* [2Cdo/128/2023](judikatura/NS-SR-2Cdo-128-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/0f52929d-f63b-4709-bc34-5f072263077a)) — 30. 7. 2025, rozsudok, citovaná pasáž
+  **Zrušené rozhodnutie.** ÚS SR nálezom [I. ÚS 58/2026](https://www.ustavnysud.sk/docDownload/0f4f5538-2bf7-4e0d-9d34-0c3eaebca83a) zo dňa 7. mája 2026 (výrok 2) zrušil citované rozhodnutie a vec vrátil najvyššiemu súdu.
   > „Ak judikatúra najvyššieho súdu, akceptovaná ústavným súdom, dospela k záveru, že právo na náhradu za obmedzenie vlastníckeho práva podľa § 23 ods. 5 zákona č. 182/1993 Z. z. vzniklo ex lege jednorazovo tomu, kto bol vlastníkom zaťaženého pozemku ku dňu účinnosti tohto zákona, nemôže byť tomu inak ani pri zriadení vecného bremena podľa § 4 ods. 1 zákona č. 66/2009 Z. z.“
   >
   > „Najvyšší súd vo svojom rozhodnutí sp. zn. 3Cdo/49/2014 konštatoval, že finančná náhrada za zriadenie vecného bremena podľa § 23 ods. 5 zákona č. 182/1993 Z. z. je nepochybne majetkovým právom osoby, ktorá je povinným subjektom z vecného bremena.“
@@ -164,7 +166,7 @@ Vyťažených bolo 28 judikatúrnych téz z 25 miestnych rozhodnutí.
   > „Neplatnosť zmluvy o nadobudnutí vlastníckeho práva k družstevnému bytu, nárok na prevod ktorého mal v zmysle … o vlastníctve bytov a nebytových priestorov len jeden z manželov, nezakladá skutočnosť, že zmluvu ako nadobúdatelia uzatvorili obaja manželia“
   >
   > „Podľa názoru dovolacieho súdu aj keď účelom zákonom stanoveného nároku člena bytového družstva na prevod vlastníctva bytu, nájom ktorého je s členstvom v bytovom družstve spojený, je ochrana jeho majetkovej hodnoty, v rozpore s ktorým účelom nemôže byť členom družstva slobodne prejavená vôľa nadobudnúť družstevný byt do BSM“
-- *NS SR* [2MCdo/8/2013](judikatura/NS-SR-2MCdo-8-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/14464f2a-8ffc-4433-bfce-f808ad1e2fb3)) — 29. 5. 2014, rozsudok, citovaná pasáž
+- *NS SR* [2MCdo/8/2013](judikatura/NS-SR-2MCdo-8-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/14464f2a-8ffc-4433-bfce-f808ad1e2fb3)) — 29. 5. 2014, uznesenie, citovaná pasáž
   > „Pre správne posúdenie opodstatnenosti žaloby v danej veci, bolo potrebné riešiť otázku, či nadobudnutie nehnuteľnosti postupom podľa § 16 a § 28 zákona č. 182/1993 Z.z. manželom, ktorý je výlučným členom bytového družstva, má za následok vznik jeho výlučného vlastníckeho práva k predmetu prevodu, alebo či dôjde k založeniu spoluvlastníckeho práva oboch manželov v zmysle § 143 Občianskeho zákonníka.“
   >
   > „Nie je pritom rozhodujúce, z akých prostriedkov bola zaplatená kúpna cena bytu, nakoľko táto okolnosť nemá vplyv na transformáciu výlučného majetku jedného z manželov pred uzavretím manželstva (majetku nadobudnutého jedným z manželov za majetok patriaci do výlučného vlastníctva tohto manžela). Keďže žalobkyňa nadobudla členstvo a nájom bytu ešte pred uzavretím manželstva, uzavretím manželstva vzniklo manželom len právo spoločného nájmu družstevného bytu, nie však spoločné členstvo v družstve a prevod bytu len do vlastníctva žalobkyne bol v súlade s § 16 a § 28 zákona č. 182/1993 Z.z.“
